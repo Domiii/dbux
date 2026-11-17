@@ -5,7 +5,7 @@
   "description": "> TODO: description",
   "author": "Domi",
   "homepage": "https://github.com/Domiii/dbux#readme",
-  "license": "Apacha-2.0",
+  "license": "Apache-2.0",
   "main": "src/index.js",
   "bin": {
     "dbux-webpack": "bin/dbux-webpack.js"
